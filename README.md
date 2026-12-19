@@ -4,7 +4,7 @@ Første nettsideforslag for minibuss og selskapskjøring fra Modum. Koden ligger
 
 ## Lokal oppstart
 
-Krever Node.js 24 og npm. Kjør `npm ci` fra prosjektroten første gang. Velg **Start Minibussen** i IntelliJ eller kjør `npm run dev`. Åpne `http://127.0.0.1:3187/minibussen/`. Kjør `npm run lint` og `npm run build` før publisering. Bygget ligger i `out/`.
+Krever Node.js 24 og npm. Kjør `npm ci` fra prosjektroten første gang. Velg **Start Minibussen** i IntelliJ eller kjør `npm run dev`. Åpne `http://127.0.0.1:3187/`. Kjør `npm run lint` og `npm run build` før publisering. Bygget ligger i `out/`.
 
 ## Publisering
 
