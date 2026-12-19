@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #fbf9f3;
+  color: #202923;
+}
+body { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: .18rem solid currentColor; outline-offset: .25rem; }
+.shell { width: min(68rem, calc(100% - 2rem)); margin-inline: auto; }
+.skip { position: absolute; inset-inline-start: 1rem; top: -8rem; z-index: 3; padding: .75rem; background: #fbf9f3; }
+.skip:focus { top: .75rem; }
+.header { position: sticky; top: 0; z-index: 2; background: #fbf9f3; border-bottom: 1px solid #cbcfc5; }
+.header-inner, nav { display: flex; align-items: center; gap: clamp(.65rem, 3vw, 2rem); flex-wrap: wrap; }
+.header-inner { justify-content: space-between; min-height: 4rem; padding-block: .6rem; }
+nav a { padding-block: .5rem; text-underline-offset: .25em; }
+.brand { font-weight: 800; text-decoration: none; }
+main, section[id] { scroll-margin-top: 7rem; }
+.hero { background: #eaf0e4; }
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.75rem, 7vw, 6rem);
+  padding-block: clamp(2.5rem, 8vw, 6.25rem);
+}
+.eyebrow { margin: 0 0 1rem; color: #344539; font-weight: 700; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.02; margin: 0; }
+h1 { font-size: clamp(2.45rem, 7vw, 5.25rem); max-width: 14ch; letter-spacing: -.035em; }
+h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); }
+p { line-height: 1.65; }
+.lead { font-size: 1.13rem; }
+.button {
+  display: inline-block;
+  margin-top: .5rem;
+  padding: .75rem 1rem;
+  background: #244c39;
+  color: #fff;
+  border-radius: .2rem;
+  text-underline-offset: .23em;
+  font-weight: 700;
+}
+.button:focus-visible { outline-color: #244c39; }
+.route { display: grid; gap: 2.4rem; border-left: 2px dashed #587a61; margin-left: .55rem; padding-left: 1.25rem; }
+.route-stop { position: relative; font-weight: 750; font-size: 1.1rem; }
+.route-stop::before { content: ""; position: absolute; left: -1.65rem; top: .34em; width: .6rem; height: .6rem; border-radius: 50%; background: #244c39; }
+.details { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: clamp(2rem, 6vw, 4rem); }
+.details section { border-top: 1px solid #87998a; padding-top: 1rem; }
+.details p { max-width: 44ch; }
+.note { color: #4c5850; }
+footer { padding-block: 1rem; color: #4c5850; border-top: 1px solid #cbcfc5; }
+@media (max-width: 42rem) {
+  .hero-inner, .details { grid-template-columns: 1fr; }
+  .route { gap: 1rem; }
+}

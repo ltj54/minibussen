@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.idea/
+*.iml
+next-env.d.ts
+*.tsbuildinfo
+.env*
+*.pem
+*.key
+*.log
+tmp/
+private/
+KRAVSPESIFIKASJON.md
+AVTALEUTKAST_NETTSIDE_OG_DRIFT.md
