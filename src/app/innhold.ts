@@ -3,12 +3,12 @@ import type { StaticImageData } from "next/image";
 export const seksjoner = {
   innhold: "innhold",
   turer: "turer",
-  kontakt: "kontakt",
   minibussen: "minibussen",
   bestilling: "bestilling",
   praktisk: "praktisk",
-  personvern: "personvern",
 } as const;
+
+export const personvernSti = "/personvern/";
 
 type Kapasitet = {
   rullestolplasser: number;
