@@ -121,12 +121,6 @@ export default function Home() {
           <div className="shell info-grid">
             <div>
               <h2 id="minibuss-tittel">Om minibussen</h2>
-              {innhold.modell && (
-                <p>
-                  <strong>{innhold.modell.navn}</strong>
-                  {!innhold.modell.bekreftet && " er modellforslaget i denne skissen."}
-                </p>
-              )}
               <div className="photo-slot vehicle-photo">
                 {bilde ? <Image src={bilde.fil} alt={bilde.alt} /> : <p>Bilde av minibussen kommer</p>}
               </div>
