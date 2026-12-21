@@ -7,6 +7,7 @@ export const seksjoner = {
   minibussen: "minibussen",
   bestilling: "bestilling",
   praktisk: "praktisk",
+  personvern: "personvern",
 } as const;
 
 type Kapasitet = {
@@ -14,8 +15,11 @@ type Kapasitet = {
   passasjerseter: number;
 };
 
+type Bilde = { fil: StaticImageData; alt: string };
+
 type MinibussInnhold = {
-  bilde?: { fil: StaticImageData; alt: string };
+  forsidebilde?: Bilde;
+  bilde?: Bilde;
   modell?: { navn: string; bekreftet: boolean };
   maksPassasjerer?: number;
   kapasitet?: Kapasitet[];
@@ -25,14 +29,15 @@ type MinibussInnhold = {
   omPris?: string;
   omBekreftelse?: string;
   omBetaling?: string;
+  omFaktura?: string;
   omEndring?: string;
-  foretak?: { navn: string; organisasjonsnummer: string };
+  foretak: { navn: string; organisasjonsnummer: string; epost?: string };
 };
 
 export const innhold: MinibussInnhold = {
   modell: { navn: "Mercedes-Benz Sprinter 519 CDI", bekreftet: false },
   maksPassasjerer: 16,
-  omHenting: "Minibussen har base i Åmot i Modum. Ring Grethe for å avtale hentested. Lengre turer, for eksempel til Vestlandet, avtales på forhånd.",
+  omHenting: "Vi har base i Åmot i Modum. Ring for å avtale henting og spør om turer til for eksempel Drammen, Kongsberg, Hønefoss eller Gardermoen. Lengre turer til blant annet Vestlandet avtales på forhånd.",
   foretak: {
     navn: "Frk. Johannessen Persontransport",
     organisasjonsnummer: "938 935 610",

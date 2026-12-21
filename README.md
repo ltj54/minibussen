@@ -12,11 +12,11 @@ Sett `MINIBUSSEN_BOOKING_PHONE` i `.env.local` når nummeret er godkjent for pub
 
 ## Bil, hentesteder og vilkår
 
-Fyll inn godkjente opplysninger i `src/app/innhold.ts`. Importer det godkjente bilbildet fra `src/app/images/` og sett `bilde` med bildefilen og en kort alternativ tekst. Skriv inn én kapasitetsrad per godkjent oppsett, med antall rullestolplasser i bruk og antall øvrige passasjerplasser. Feltene for bagasje, hentesteder, telefontid, pris, bekreftelse, betaling, endring og foretak vises gjennom den statiske eksporten når de er fylt inn.
+Fyll inn godkjente opplysninger i `src/app/innhold.ts`. Importer bildene fra `src/app/images/`. Sett `forsidebilde` for bildet øverst og `bilde` for bildet under «Om minibussen». Gi begge en kort alternativ tekst som beskriver motivet. Skriv inn én kapasitetsrad per godkjent oppsett, med antall rullestolplasser i bruk og antall øvrige passasjerplasser. Feltene for bagasje, hentesteder, telefontid, pris, bekreftelse, betaling, endring og foretak vises gjennom den statiske eksporten når de er fylt inn.
 
 ## Kontaktskjema
 
-Skjemaet tar imot spørsmål og prisforespørsler. Grethe bekrefter turen separat. Ved bruk av FormSubmit, følg [aktiveringen hos FormSubmit](https://formsubmit.co/) med den godkjente mottakeradressen og testinnhold. Etter aktivering bruker du adressen med FormSubmits tilfeldige alias, på formen `https://formsubmit.co/<alias>`. Sett den som `MINIBUSSEN_FORMSUBMIT_ENDPOINT` i `.env.local` og som repository-variabel med samme navn for GitHub Pages. Uten alias vises skjemaet stengt. FormSubmit viser sin egen bekreftelsesside og håndterer spamkontroll.
+Skjemaet tar imot spørsmål og prisforespørsler. Grethe bekrefter turen separat. Ved bruk av FormSubmit, følg [aktiveringen hos FormSubmit](https://formsubmit.co/) med den godkjente mottakeradressen og testinnhold. Etter aktivering bruker du adressen med FormSubmits tilfeldige alias, på formen `https://formsubmit.co/<alias>`. Sett den som `MINIBUSSEN_FORMSUBMIT_ENDPOINT` i `.env.local` og som repository-variabel med samme navn for GitHub Pages. Uten alias kan feltene prøves i skissen med deaktivert sendeknapp. FormSubmit viser sin egen bekreftelsesside og håndterer spamkontroll.
 
 Før bruk med kunder, avklar hvem som skal motta og slette henvendelser, og vurder leverandørens avtale og personverninformasjon. FormSubmit oppgir [30 dagers lagring](https://formsubmit.co/documentation). Send en prøveforespørsel fra det faktiske domenet og sjekk både bekreftelsen i nettleseren og at e-posten kommer fram og kan besvares.
 

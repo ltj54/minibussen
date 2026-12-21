@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
+
+const sourceSerif = localFont({ src: "./fonts/source-serif-4.woff2", variable: "--font-heading", display: "swap" });
 
 export const metadata: Metadata = {
   title: "Minibussen | Minibuss med sjåfør fra Modum",
@@ -9,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="nb">
+    <html lang="nb" className={sourceSerif.variable}>
       <body>{children}</body>
     </html>
   );
