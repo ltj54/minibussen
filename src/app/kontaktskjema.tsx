@@ -1,4 +1,5 @@
 import { seksjoner } from "./innhold";
+import { Reiseperiode } from "./reiseperiode";
 
 const formSubmitEndpoint = process.env.MINIBUSSEN_FORMSUBMIT_ENDPOINT?.trim();
 const formAction = formSubmitEndpoint?.match(/^https:\/\/formsubmit\.co\/[a-z\d_-]+\/?$/i)?.[0];
@@ -19,6 +20,7 @@ export function Kontaktskjema() {
           ) : (
             <p className="form-note" id="kontakt-status">Kontaktskjemaet er foreløpig stengt for innsending.</p>
           )}
+          <Reiseperiode />
           <fieldset disabled={!formAction}>
             <legend>Kontaktopplysninger</legend>
             <label htmlFor="kontakt-navn">Navn</label>
@@ -26,7 +28,7 @@ export function Kontaktskjema() {
             <label htmlFor="kontakt-epost">E-post</label>
             <input id="kontakt-epost" name="email" type="email" autoComplete="email" maxLength={254} required />
             <label htmlFor="kontakt-melding">Melding</label>
-            <p className="form-note" id="kontakt-melding-hjelp">For prisforespørsler holder det med dato, stedene dere vil reise mellom og antall reisende. Unngå helseopplysninger og fødselsnummer.</p>
+            <p className="form-note" id="kontakt-melding-hjelp">For prisforespørsler, oppgi hentested, reisemål og antall reisende. Unngå helseopplysninger og fødselsnummer.</p>
             <textarea id="kontakt-melding" name="message" rows={5} maxLength={2000} aria-describedby="kontakt-melding-hjelp" required />
             <input type="hidden" name="_subject" value="Ny forespørsel til Minibussen" />
             <button className="button" type="submit">Send forespørsel</button>
