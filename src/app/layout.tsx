@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Minibussen | Nettsideforslag",
-  description: "Nettsideforslag for minibuss og selskapskjøring fra Modum.",
+  title: "Minibussen | Minibuss med sjåfør fra Modum",
+  description: "Minibuss med sjåfør fra Modum for selskap, utflukter og lengre turer. Bestill på telefon.",
   robots: { index: false, follow: false },
 };
 

@@ -27,6 +27,9 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+        env:
+          MINIBUSSEN_BOOKING_PHONE: ${{ vars.MINIBUSSEN_BOOKING_PHONE }}
+          MINIBUSSEN_FORMSUBMIT_ENDPOINT: ${{ vars.MINIBUSSEN_FORMSUBMIT_ENDPOINT }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: out
